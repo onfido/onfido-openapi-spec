@@ -16,6 +16,7 @@ properties:
     description: Type of ID number.
   value:
     type: string
+    maxLength: 255
     description: Value of ID number
   state_code:
     type: string
