@@ -6,24 +6,31 @@ address_shared:
   properties:
     flat_number:
       type: string
+      maxLength: 255
       description: The flat number of this address
     building_number:
       type: string
+      maxLength: 255
       description: The building number of this address
     building_name:
       type: string
+      maxLength: 255
       description: The building name of this address
     street:
       type: string
+      maxLength: 255
       description: The street of the applicant's address
     sub_street:
       type: string
+      maxLength: 255
       description: The sub-street of the applicant's address
     town:
       type: string
+      maxLength: 255
       description: The town of the applicant's address
     postcode:
       type: string
+      maxLength: 255
       description: The postcode or ZIP of the applicant's address
     country:
       type: string
@@ -32,19 +39,23 @@ address_shared:
       description: The 3 character ISO country code of this address. For example, GBR is the country code for the United Kingdom
     state:
       type: string
+      maxLength: 255
       description: The address state. US states must use the USPS abbreviation (see also ISO 3166-2:US), for example AK, CA, or TX.
     line1:
       type: string
+      maxLength: 255
       nullable: true
       pattern: ^[^!$%^*=<>]*$
       description: Line 1 of the applicant's address
     line2:
       type: string
+      maxLength: 255
       nullable: true
       pattern: ^[^!$%^*=<>]*$
       description: Line 2 of the applicant's address
     line3:
       type: string
+      maxLength: 255
       nullable: true
       pattern: ^[^!$%^*=<>]*$
       description: Line 3 of the applicant's address

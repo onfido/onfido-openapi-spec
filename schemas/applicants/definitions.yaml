@@ -3,6 +3,7 @@ applicant_shared:
   properties:
     email:
       type: string
+      maxLength: 255
       description: The applicant's email address. Required if doing a US check, or a UK check for which `applicant_provides_data` is `true`.
     dob:
       type: string
@@ -14,6 +15,7 @@ applicant_shared:
         $ref: id_number.yaml
     phone_number:
       type: string
+      maxLength: 255
       description: The applicant's phone number
 
 applicant_request:
@@ -79,11 +81,13 @@ applicant_update:
 
 applicant_first_name:
   type: string
+  maxLength: 255
   pattern: ^[^!#$%*=<>;{}"]*$
   description: The applicant's first name
 
 applicant_last_name:
   type: string
+  maxLength: 255
   pattern: ^[^!#$%*=<>;{}"]*$
   description: The applicant's surname
 
